@@ -216,7 +216,9 @@ Darkness: 80%
 Streetlight: ON
 ~~~
 
----
+---<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/1fc47628-754c-456f-9258-4a7208c9fa0b" />
+
+
 
 ## Working
 
